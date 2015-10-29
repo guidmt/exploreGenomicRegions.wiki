@@ -10,17 +10,15 @@ exploreGenomicsRegions allow:
 * the identification of significant chromatin domains along the genome using a reference coordinates
 * the visualization of this significant chromatins domains
 
-working in progress:
+**working in progress:**
 * relation between chromatin domains and chromatin features (e.g. TSSs, genebody)
 * integration with gene-expression data
 
-Characteristics:
+**Characteristics:**
 * R-based, the pipeline is not a R-package
-dependency 
-
-* _regioneR_
-*_BSgenome.Mmusculus.UCSC.mm9 #or the genome that the user want to use**
-*_RColorBrewer_
-*_dendextend_
+dependency:
+* regioneR
+* RColorBrewer
+* dendextend
 
 _**This tools is the beta version very distance to be the final versions**_
