@@ -18,14 +18,13 @@ One times that the packages are loaded, use source function to upload the functi
 
 The first function that the user must use is loadBedFile. Given a reference bed file (e.g. coordinate of enhancers regions), the script estimate the overlap with others genomic regions, the p.values of overlap. 
 This function require several arguments:
-sampleinfo_file: a tab delimited file with the name of the files and alias for these. The alias will be used for plots. 
-reference_tab: a bed file of the reference genomic regions
-dir_reference_tab: directory that contain the reference bed file
-dir_files_bed: the directory with the others bed files
-genome: the genome to use during the analysis
-perm_number: the number of permutation to use to conduct the analysis and estimate the p-values between overlapped regions
+* **sampleinfo_file**: a tab delimited file with the name of the files and alias for these. The alias will be used for plots. 
+* **reference_tab**: a bed file of the reference genomic regions
+* **dir_reference_tab**: directory that contain the reference bed file
+* **dir_files_bed**: the directory with the others bed files
+*** genome**: the genome to use during the analysis
+* **perm_number**: the number of permutation to use to conduct the analysis and estimate the p-values between overlapped regions
 output_dir:directory where you want save the analysis
-
     results_overlap<-  loadBedFile(sampleinfo_file="sampleinfo_file_integrationbed_example.txt",reference_tab="myreference_file.bed", dir_reference_tab="/media/data_disk/repbase_analysis/NAST_carninci/",dir_files_bed="/media/data_disk/atlas_mouse_data/compendium_for_repetitiveelements_analysis",genome="mm9",perm_number=1,output_file="test_integration",output_dir="/media/data_disk/script_utility/exploreGenomicRegions")
 
     matrixpvalue<-getPvalueMatrix(results_overlap=results_overlap,tabinfofile=tabinfofile)
