@@ -15,9 +15,9 @@ One times that the packages are loaded, use source function to upload the functi
     source("extractQuantile.R")
     source("cutHclust.R")
 ## Find overlap with a reference bed files
-
 The first function that the user must use is loadBedFile. Given a reference bed file (e.g. coordinate of enhancers regions), the script estimate the overlap with others genomic regions, the p.values of overlap. 
 This function require several arguments:
+
 * **sampleinfo_file**: a tab delimited file with the name of the files and alias for these. The alias will be used for plots. 
 * **reference_tab**: a bed file of the reference genomic regions
 * **dir_reference_tab**: directory that contain the reference bed file
@@ -33,6 +33,11 @@ output:
 * an object that contain the matrix, a vector with the p-values
 * an .RData with the results of loadBedFile
 
+## Create a matrix with the p-values
+To create a matrix with the p-values of overlaps between genomic regions, the user can use matrixpvalue. 
+This function require the object results_overlap create before with loadBedfile and the sampleinfo file used before. 
+
     matrixpvalue<-getPvalueMatrix(results_overlap=results_overlap,tabinfofile=tabinfofile)
 
+## To create the plot use plotTriangleHeatmap. 
     clustering<-plotTriangleHeatmap(matrixpvalue=matrixpvalue,results_overlap=results_overlap,output="test")
