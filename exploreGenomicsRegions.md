@@ -1,7 +1,7 @@
 ### **Welcome to the exploreGenomicRegions wiki!**
-contact: malagoli@ingm.org
+**contact: malagoli@ingm.org**
 
-last update: 29/10/2015
+**last update: 29/10/2015**
 
 This is the official repository of exploreGenomicRegions. This is a tool R-based that allow the integration of omics data and their exploration. A bioinformatics challenge during the analysis of ChIP-seq data (and other omics data) is the integration of this data and the extraction of relevant biological information. In particular, the identification of chromatin domains and and their visualization. 
 
