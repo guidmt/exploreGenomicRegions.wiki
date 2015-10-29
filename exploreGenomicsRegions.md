@@ -18,8 +18,11 @@ Characteristics:
 * R-based, the pipeline is not a R-package
 *** dependency: **
 _regioneR  _
+
 _BSgenome.Mmusculus.UCSC.mm9 #or the genome that the user want to use_
+
 _RColorBrewer_
+
 _dendextend_
 
 _**This tools is the beta version very distance to be the final versions**_
