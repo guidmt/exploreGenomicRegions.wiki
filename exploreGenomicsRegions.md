@@ -16,10 +16,10 @@ working in progress:
 
 Characteristics:
 * R-based, the pipeline is not a R-package
-*** dependency: **
-_regioneR  _
+_dependency_: 
+_regioneR_
 
-_BSgenome.Mmusculus.UCSC.mm9 #or the genome that the user want to use_
+_BSgenome.Mmusculus.UCSC.mm9 #or the genome that the user want to use**
 
 _RColorBrewer_
 
